@@ -1,6 +1,21 @@
 
 // Data Constants
 const PROJECTS = [
+       {
+      id: '4',
+      title: 'Replai - Royal Match Clients',
+      category: 'Content Production',
+      image: 'assets/royal-match-thumb.jpg',
+      video: 'assets/royal-match.m4v',
+      isPortrait: true,
+      gallery: [
+        'assets/royal-match-screen1.jpg',
+        'assets/29821.png'
+      ],
+      description: 'During my time at Replai, I delivered 100+ mobile videos, taking them from a concept brief to a finished cinematic. My work involved modeling the environments, animating the characters through various gameplay scenarios, and handling the final rendering. After being promoted to Team Lead, my focus shifted to overseeing the production pipeline and guiding creators.',
+      software: ['Blender', 'Maya', 'After Effects'],
+      year: '2024 - 2025'
+    },
     {
       id: '1',
       title: 'Medical Examination Table',
@@ -50,21 +65,6 @@ const PROJECTS = [
       year: '2025'
     },
 
-    {
-      id: '4',
-      title: 'Replai - Royal Match Clients',
-      category: 'Content Production',
-      image: 'assets/royal-match-thumb.jpg',
-      video: 'assets/royal-match.m4v',
-      isPortrait: true,
-      gallery: [
-        'assets/royal-match-screen1.jpg',
-        'assets/29821.png'
-      ],
-      description: 'During my time at Replai, I delivered 100+ mobile videos, taking them from a concept brief to a finished cinematic. My work involved modeling the environments, animating the characters through various gameplay scenarios, and handling the final rendering. After being promoted to Team Lead, my focus shifted to overseeing the production pipeline and guiding creators.',
-      software: ['Blender', 'Maya', 'After Effects'],
-      year: '2024 - 2025'
-    },
     {
       id: '3',
       title: 'Character Animations',
