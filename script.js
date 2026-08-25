@@ -49,7 +49,7 @@ const PROJECTS = [
       software: ['Marvelous Designer', 'Blender' ],
       year: '2025'
     },
-   
+
     {
       id: '4',
       title: 'Replai - Royal Match Clients',
