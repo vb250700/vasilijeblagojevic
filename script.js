@@ -49,27 +49,7 @@ const PROJECTS = [
       software: ['Marvelous Designer', 'Blender' ],
       year: '2025'
     },
-    {
-      id: '7',
-      title: 'Viking armor',
-      category: 'Game ready assets',
-      image: 'assets/Viking.png',
-      gallery: [
-        'assets/Render1.png',
-        'assets/Shield_render1.png',
-        'assets/Shield_render2.png',
-        'assets/Shield_high_low.png',
-        'assets/Axe.png',
-        'assets/Axe1.png',
-        'assets/Axe_low_high.png',
-        'assets/Helmet.png',
-        'assets/Helmet1.png',
-        'assets/Helmet_low.png'
-      ],
-      description: 'Created this stylized Viking set to focus on clean, optimized modeling for games. The goal was to keep the geometry light while using the baking process to carry the detail.',
-      software: ['Blender', 'Substance Painter'],
-      year: '2023'
-    },
+
     {
       id: '4',
       title: 'Replai - Royal Match Clients',
